@@ -1,31 +1,24 @@
-# Daily Basket — Expo cross-platform app
+# Daily Basket
+
+An Expo shopping interface that helps customers browse product categories and see cart totals while they shop. Products, prices and images are sample catalog data.
+
+- Browse categories in a mobile strip or a desktop sidebar.
+- Jump to a product section and follow the active category while scrolling.
+- Add or remove products and see a running item count and total.
 
 ## Run locally
-```bash
-npm install
-npx expo start
+
+Use Node.js 20.19+ and npm.
+
+```sh
+npm ci
+npm run web
 ```
-- Press `a` for Android
-- Press `i` for iOS (requires macOS/Xcode)
-- Press `w` for Web
 
-## Publish to Expo Snack
-1. Open https://snack.expo.dev/
-2. Create a new Snack.
-3. Upload/copy `App.js`, `app.json`, `package.json`, and the `src/` directory.
-4. Ensure the dependency versions in `package.json` are selected.
-5. Test Android, iOS and Web previews, then use Share to copy the Snack URL.
+Use `npm run android` or `npm run ios` for native previews with a configured emulator or simulator. Run `npm run build` to export static web files to `dist`. A clean install and web export were verified. Native builds were not tested.
 
-## Deploy to Vercel
-1. Import this GitHub repository into Vercel.
-2. Keep the build command as `npm run build` and the output directory as `dist` (configured in `vercel.json`).
-3. Deploy the project. New pushes to `main` will trigger a redeployment when Git integration is enabled.
+## Implementation
 
-## Implementation notes
-- React Context + reducer centralizes cart state.
-- Product `+` / `−` is a single toggle action.
-- Category section coordinates are recorded with `onLayout`.
-- Scroll position updates the active category; selecting a category scrolls to its section.
-- Layout switches at 760px: left sidebar on wide web, horizontal category panel on mobile.
-- Demo catalog/images/prices are placeholder content pending access to the supplied Figma design.
-# category-
+React Native and Expo render the interface. React Context and a reducer manage cart state. Layout measurements link the category navigator to the scroll position.
+
+Vercel can build the web app with the included `vercel.json`, which runs `npm run build` and serves `dist`.
