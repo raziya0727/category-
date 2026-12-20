@@ -6,6 +6,8 @@ An Expo shopping interface that helps customers browse product categories and se
 - Jump to a product section and follow the active category while scrolling.
 - Add or remove products and see a running item count and total.
 
+[Live demo](https://category-neon.vercel.app/) · The browser cart add/remove workflow was verified.
+
 ## Run locally
 
 Use Node.js 20.19+ and npm.
