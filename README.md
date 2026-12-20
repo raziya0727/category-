@@ -8,6 +8,8 @@ An Expo shopping interface that helps customers browse product categories and se
 
 [Live demo](https://category-neon.vercel.app/) · The browser cart add/remove workflow was verified.
 
+![Daily Basket shopping interface](daily-basket-demo.jpg)
+
 ## Run locally
 
 Use Node.js 20.19+ and npm.
